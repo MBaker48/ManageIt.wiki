@@ -1,0 +1,1 @@
+_Manage It is an inventory management software, a web application that tracks inventory and stocks, also creates order and manage orders and payments._
