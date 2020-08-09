@@ -1,6 +1,6 @@
 # Installation Instructions:
 1.	Download The source code and the database. 
-2.	For Windows users Ensure you have  PHP, and Web server apache2 with php and mysqli and PhpMyAdmin on your operating system, if not download them.
+2.	For Windows users Ensure you have  PHP, Web server apache2 with php and mysqli and PhpMyAdmin on your operating system, if not download them.
 3.	In PhpMyAdmin create a database and name it stock, then import the database script there.
 4.	Copy the source code file into the html folder or the htdocs file.
 5.	Go to **stock/index.php** and change the localhost port number to your suitable port number. See the image below
