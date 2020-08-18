@@ -1,5 +1,3 @@
-# Mohammed Baker
-
 # Project Documentation
 
 ![](https://github.com/MBaker48/ManageIt/blob/master/Images/Images/ManageIt.png)
